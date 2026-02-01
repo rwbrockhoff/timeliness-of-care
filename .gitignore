@@ -1,0 +1,11 @@
+# Data files
+data/
+
+# Internal notes
+project-outline.md
+
+# macOS
+.DS_Store
+
+# Tableau temp files
+.~*.twbr
