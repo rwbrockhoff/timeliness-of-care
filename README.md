@@ -13,7 +13,7 @@ ED overcrowding leads to longer wait times and patients leaving without being se
 ## Key Findings
 
 - **148 minutes median ED wait time** nationally (~2.5 hours)
-- **Geographic variation** — Northeast has longest waits (DC: 317 min), Midwest/Plains shortest (SD: 114 min)
+- **Geographic variation** — Northeast has longest waits (DC: 317 min), Midwest shortest (SD: 114 min)
 - **LWBS correlates with wait time** — Hospitals over 4 hours average 4.7% LWBS vs 0.8% under 2 hours
 - **Psychiatric patients wait longer** — 100-150 minutes longer than general ED patients nationally
 

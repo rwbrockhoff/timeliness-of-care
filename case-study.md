@@ -11,6 +11,7 @@ Hospital emergency departments face capacity challenges that directly impact pat
 ## The Data
 
 **Source:** CMS Hospital Compare (data.cms.gov)
+
 - Timely and Effective Care - Hospital dataset
 - Hospital General Information dataset
 
@@ -46,12 +47,14 @@ The median ED wait time across all hospitals is **148 minutes** (approximately 2
 
 ED performance varies significantly by region:
 
-**Longest average wait times:** Northeast corridor
+**Longest average wait times:** Northeast
+
 - DC: 317 min
 - MD: 248 min
 - MA: 224 min
 
-**Shortest average wait times:** Upper Midwest/Plains
+**Shortest average wait times:** Midwest
+
 - SD: 114 min
 - ND: 113 min
 - NE: 118 min
@@ -69,11 +72,13 @@ This makes intuitive sense: patients who are able to leave tend to do so when wa
 Psychiatric patients wait significantly longer than general ED patients across almost all states:
 
 **Largest gaps:**
+
 - NC: 220 min longer for psych patients
 - ME: 213 min longer
 - VT: 202 min longer
 
 **Smallest gaps:**
+
 - SD: 35 min longer
 - HI: 49 min longer
 
@@ -94,7 +99,7 @@ This difference may reflect the nature of psychiatric visits, where patients may
 
 Based on the patterns in this data:
 
-1. **Geographic clustering is clear.** The Northeast has consistently longer wait times than the Midwest/Plains states. This could reflect population density, hospital capacity, or other regional factors.
+1. **Geographic clustering is clear.** The Northeast has consistently longer wait times than the Midwest. This could reflect population density, hospital capacity, or other regional factors.
 
 2. **LWBS correlates with wait time for general patients.** Hospitals with longer waits see more patients leave, which is an expected pattern.
 
@@ -115,6 +120,7 @@ Based on the patterns in this data:
 ## Methodology
 
 **Data Processing:**
+
 - Imported CMS CSV files into PostgreSQL
 - Used staging tables to handle column filtering and data type conversion
 - Created hospital_performance view joining hospital info with pivoted timeliness measures
@@ -122,6 +128,7 @@ Based on the patterns in this data:
 - Excluded LWBS outliers >25% as likely data quality issues
 
 **Analysis:**
+
 - State-level aggregations with median and average calculations
 - Z-score outlier identification (>2 standard deviations)
 - Calculated field for psych wait delta (psych time - general time)
